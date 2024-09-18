@@ -8,6 +8,10 @@ Through-hole componentry - faders, jack sockets, switch - _is_ designed for hand
 
 All the components go on the top of the board - with all the SMD pads on. The through-hole components are soldered on the other side.
 
+## I2C PULLUPS
+
+The board has two optional 4.7kΩ resistors as I2C pullups. You may or may not need these. If you do need them, join the solder pads near fader 1 and 2, using a blob of solder to connect top to bottom. This will engage the I2C pullups. To disable them, remove the solder with braid or a sucker to break the joint. If you don't plan on using I2C, ignore these.
+
 ## BUILDING THE ELECTRONICS
 
 As ever, you want to build up your board in height order.
